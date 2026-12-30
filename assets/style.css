@@ -1,0 +1,51 @@
+/* iOS 6 style. The prefixed gradients are for iOS 5 and 6, and the -webkit-gradient ones for iOS 3 and 4. */
+* { margin: 0; padding: 0; -webkit-box-sizing: border-box; box-sizing: border-box; }
+body {
+    font: 17px Helvetica, Arial, sans-serif; color: #000; padding-bottom: 20px; -webkit-text-size-adjust: none;
+    background: #c5ccd4 -webkit-gradient(linear, 0 0, 7 0, color-stop(0.7, #c5ccd4), color-stop(0.7, #cbd2d8)) 0 0 / 7px 7px;
+    background: repeating-linear-gradient(90deg, #c5ccd4 0, #c5ccd4 5px, #cbd2d8 5px, #cbd2d8 7px);
+    -webkit-background-size: 7px 7px;
+}
+a { color: inherit; text-decoration: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0); }
+.bar {
+    position: relative; height: 44px; border-bottom: 1px solid #2d3642; background: #6d84a2;
+    background: -webkit-gradient(linear, 0 0, 0 100%, from(#b0bccd), color-stop(0.5, #889bb3), color-stop(0.5, #8195af), to(#6d84a2));
+    background: linear-gradient(#b0bccd, #889bb3 50%, #8195af 50%, #6d84a2);
+}
+h1 {
+    font-size: 20px; line-height: 44px; text-align: center; color: #fff; text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.5);
+    margin: 0 80px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.back {
+    position: absolute; left: 8px; top: 7px; height: 30px; line-height: 28px; padding: 0 11px; font-size: 12px; font-weight: bold;
+    color: #fff; text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.5); border: 1px solid #2f4b71; -webkit-border-radius: 5px; border-radius: 5px;
+    background: #4a6c9b; background: -webkit-gradient(linear, 0 0, 0 100%, from(#8ea4c1), color-stop(0.5, #5877a2), color-stop(0.5, #486a9a), to(#4a6c9b));
+    background: linear-gradient(#8ea4c1, #5877a2 50%, #486a9a 50%, #4a6c9b);
+}
+h2 { font-size: 17px; color: #4c566c; text-shadow: 0 1px 0 #fff; margin: 18px 19px 8px; }
+.group { list-style: none; margin: 0 9px; background: #fff; border: 1px solid #a8abae; -webkit-border-radius: 9px; border-radius: 9px; }
+.group li { border-top: 1px solid #d9dadc; }
+.group li:first-child, .notes li { border-top: 0; }
+strong, small { display: block; }
+small { font-size: 13px; color: #7f7f7f; margin-top: 3px; }
+.plain { padding: 11px 12px; overflow: hidden; line-height: 21px; }
+.plain b { color: #385487; word-wrap: break-word; }
+.plain span { font-weight: bold; }
+.plain em { float: right; font-style: normal; color: #385487; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+    display: block; margin: 0 9px 18px; height: 46px; line-height: 44px; text-align: center; font-size: 20px; font-weight: bold; color: #fff;
+    text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.5); border: 1px solid #2b6b18; -webkit-border-radius: 9px; border-radius: 9px;
+    background: #3b9a22; background: -webkit-gradient(linear, 0 0, 0 100%, from(#8fd079), color-stop(0.5, #55b33b), color-stop(0.5, #3fa325), to(#3b9a22));
+    background: linear-gradient(#8fd079, #55b33b 50%, #3fa325 50%, #3b9a22);
+}
+@media (min-width: 700px) {
+    .group { margin-left: 44px; margin-right: 44px; }
+    h2, .about { margin-left: 54px; margin-right: 54px; }
+}
+.plain a { display: block; }
+h2 small { display: inline; font-weight: normal; margin-left: 4px; }
+.about { margin: 16px 19px; line-height: 22px; color: #4c566c; text-shadow: 0 1px 0 #fff; }
+.notes { padding: 11px 12px; font-size: 15px; line-height: 20px; }
+.notes ul { padding-left: 18px; }
+.notes a { color: #385487; word-wrap: break-word; }
+.notes h2, .notes h3 { font-size: 15px; margin: 8px 0 4px; }
+.notes strong { display: inline; }

@@ -1,0 +1,36 @@
+name: Publish
+
+# Rebuilds the source from the tweaks' releases. Run it by hand to pick up a new release straight away.
+
+on:
+  push:
+    branches: [master]
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: php build.php
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - uses: actions/deploy-pages@v5
+        id: deploy
