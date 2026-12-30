@@ -1,2 +1,3 @@
 Vusys/LinenSwitcher
 Vusys/WallpaperParallax
+Vusys/ctrmagic
