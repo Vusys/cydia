@@ -30,13 +30,6 @@ strong, small { display: block; }
 small { font-size: 13px; color: #7f7f7f; margin-top: 3px; }
 .plain { padding: 11px 12px; overflow: hidden; line-height: 21px; }
 .plain b { color: #385487; word-wrap: break-word; }
-.plain span { font-weight: bold; }
-.plain em { float: right; font-style: normal; color: #385487; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
-    display: block; margin: 0 9px 18px; height: 46px; line-height: 44px; text-align: center; font-size: 20px; font-weight: bold; color: #fff;
-    text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.5); border: 1px solid #2b6b18; -webkit-border-radius: 9px; border-radius: 9px;
-    background: #3b9a22; background: -webkit-gradient(linear, 0 0, 0 100%, from(#8fd079), color-stop(0.5, #55b33b), color-stop(0.5, #3fa325), to(#3b9a22));
-    background: linear-gradient(#8fd079, #55b33b 50%, #3fa325 50%, #3b9a22);
-}
 @media (min-width: 700px) {
     .group { margin-left: 44px; margin-right: 44px; }
     h2, .about { margin-left: 54px; margin-right: 54px; }
