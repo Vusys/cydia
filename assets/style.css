@@ -30,10 +30,6 @@ strong, small { display: block; }
 small { font-size: 13px; color: #7f7f7f; margin-top: 3px; }
 .plain { padding: 11px 12px; overflow: hidden; line-height: 21px; }
 .plain b { color: #385487; word-wrap: break-word; }
-@media (min-width: 700px) {
-    .group { margin-left: 44px; margin-right: 44px; }
-    h2, .about { margin-left: 54px; margin-right: 54px; }
-}
 .plain a { display: block; }
 h2 small { display: inline; font-weight: normal; margin-left: 4px; }
 .about { margin: 16px 19px; line-height: 22px; color: #4c566c; text-shadow: 0 1px 0 #fff; }
@@ -42,3 +38,7 @@ h2 small { display: inline; font-weight: normal; margin-left: 4px; }
 .notes a { color: #385487; word-wrap: break-word; }
 .notes h2, .notes h3 { font-size: 15px; margin: 8px 0 4px; }
 .notes strong { display: inline; }
+@media (min-width: 700px) {
+    .group { margin-left: 44px; margin-right: 44px; }
+    h2, .about { margin-left: 54px; margin-right: 54px; }
+}

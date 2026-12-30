@@ -4,7 +4,7 @@ A Cydia source for my iOS 6 tweaks. Add this in Cydia under Manage > Sources:
 
     http://vusys.github.io/cydia
 
-GitHub sends old devices on to HTTPS, which iOS 6 may refuse without a fix such as TLSFix. If the source won't load,
+It loads on an iPhone 5 with iOS 6.1.4 and TLSFix. GitHub redirects to HTTPS, so if it won't load on another device,
 download the `.deb` from the tweak's own releases page.
 
 ## How it works
