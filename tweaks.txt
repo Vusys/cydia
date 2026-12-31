@@ -1,3 +1,4 @@
 Vusys/LinenSwitcher
 Vusys/WallpaperParallax
 Vusys/ctrmagic
+Vusys/musicadd
